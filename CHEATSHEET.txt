@@ -1,0 +1,2 @@
+COMMAND 			DESCRIPTION
+1. ECHO				Output any text that we provide
