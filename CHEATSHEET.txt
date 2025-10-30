@@ -20,4 +20,7 @@ Gobuster flag	Description
 -w	Path to your wordlist
 -U and -P	Username and Password for Basic Auth
 -p <x>	Proxy to use for requests
--c <http cookies>	Specify a cookie for simulating your auth
+-c <http cookies>	Specify a cookie for simulating your
+
+TO FIND USERS THAT HAS SUDO ABILITIES
+(COMMAND) getent group sudo wheel
